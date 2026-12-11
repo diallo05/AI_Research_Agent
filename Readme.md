@@ -111,12 +111,6 @@ source venv_agents/bin/activate
 pip install -r requirements.txt
 ```
 
-Si nécessaire, installer les intégrations utilisées :
-
-```bash
-pip install -U langchain-ollama langchain-tavily
-```
-
 ### 4. Installer et lancer Ollama
 
 Télécharger Ollama depuis :
